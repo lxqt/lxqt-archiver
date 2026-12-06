@@ -51,6 +51,26 @@
 
 #include <map>
 
+// A failed extraction may leave partial files in the temp dir, which would
+// then be taken as already extracted.
+static void removeTempPaths(const QString& tempDir, const QStringList& paths) {
+    const QString root = QDir(tempDir).canonicalPath() + QLatin1Char('/');
+    for(const auto& path : paths) {
+        QFileInfo info(path);
+        // archive paths may hold ".." or go through an extracted symlink: never leave the temp dir
+        const QString parent = QFileInfo(info.absolutePath()).canonicalFilePath() + QLatin1Char('/');
+        if(root.size() == 1 || !parent.startsWith(root)) {
+            continue;
+        }
+        if(info.isDir() && !info.isSymLink()) {
+            QDir(path).removeRecursively();
+        }
+        else {
+            QFile::remove(path);
+        }
+    }
+}
+
 
 MainWindow::MainWindow(QWidget* parent):
     QMainWindow(parent),
@@ -669,7 +689,12 @@ void MainWindow::onDragStarted() {
                 }
             }
             else { // wait until all files are extracted
-                connect(archiver_.get(), &Archiver::finish, drag, [drag]() {
+                connect(archiver_.get(), &Archiver::finish, drag, [this, drag, fileNames](FrAction, ArchiverError err) {
+                    if(err.hasError()) {
+                        removeTempPaths(tempDir_, fileNames);
+                        drag->deleteLater();
+                        return;
+                    }
                     if(drag->exec(Qt::CopyAction) == Qt::IgnoreAction && drag) {
                         drag->deleteLater();
                     }
@@ -957,7 +982,7 @@ void MainWindow::onActionFinished(FrAction action, ArchiverError err) {
                 }
             }
 
-            QMessageBox::critical(this, tr("Error"), err.message());
+            err.showDialog(this);
             return;
         }
         //qDebug("content listed");
@@ -1005,6 +1030,7 @@ void MainWindow::onActionFinished(FrAction action, ArchiverError err) {
         }
         else {
             password_.clear(); // the password may have been wrong
+            removeTempPaths(tempDir_, launchPaths_);
         }
         launchPaths_.clear();
         break;
@@ -1017,7 +1043,7 @@ void MainWindow::onActionFinished(FrAction action, ArchiverError err) {
     }
 
     if(err.hasError()) {
-        QMessageBox::critical(this, tr("Error"), err.message());
+        err.showDialog(this);
     }
 }
 
