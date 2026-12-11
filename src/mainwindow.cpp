@@ -51,8 +51,9 @@
 
 #include <map>
 
-// A failed extraction may leave partial files in the temp dir, which would
-// then be taken as already extracted.
+// A file in the temp dir is taken as already extracted, so only a successful
+// extraction may leave files there. A failed one can leave truncated, empty or
+// full-size corrupt files, and its exit status doesn't say which file failed.
 static void removeTempPaths(const QString& tempDir, const QStringList& paths) {
     const QString root = QDir(tempDir).canonicalPath() + QLatin1Char('/');
     for(const auto& path : paths) {
@@ -556,6 +557,7 @@ void MainWindow::on_actionExtract_triggered(bool /*checked*/) {
 
 void MainWindow::viewSelectedFiles() {
     launchPaths_.clear();
+    extractPaths_.clear();
     if(tempDir_.isEmpty()) {
         return;
     }
@@ -572,6 +574,7 @@ void MainWindow::viewSelectedFiles() {
                         password_ = PasswordDialog::askPassword(this).toStdString();
                     }
                     files.emplace_back(item->data());
+                    extractPaths_ << fileName;
                 }
             }
         }
@@ -651,6 +654,7 @@ void MainWindow::onDragStarted() {
     if(auto selModel = ui_->fileListView->selectionModel()) {
         const QString curDirPath = QString::fromStdString(currentDirPath_);
         QStringList fileNames;
+        QStringList extractPaths; // only these are written by this extraction
         std::vector<const FileData*> files;
         const QModelIndexList indexes = selModel->selectedRows();
         for(const auto idx : indexes) {
@@ -669,6 +673,7 @@ void MainWindow::onDragStarted() {
                             password_ = PasswordDialog::askPassword(this).toStdString();
                         }
                         files.emplace_back(item->data());
+                        extractPaths << fileName;
                     }
                 }
             }
@@ -689,9 +694,9 @@ void MainWindow::onDragStarted() {
                 }
             }
             else { // wait until all files are extracted
-                connect(archiver_.get(), &Archiver::finish, drag, [this, drag, fileNames](FrAction, ArchiverError err) {
+                connect(archiver_.get(), &Archiver::finish, drag, [this, drag, extractPaths](FrAction, ArchiverError err) {
                     if(err.hasError()) {
-                        removeTempPaths(tempDir_, fileNames);
+                        removeTempPaths(tempDir_, extractPaths);
                         drag->deleteLater();
                         return;
                     }
@@ -1030,9 +1035,10 @@ void MainWindow::onActionFinished(FrAction action, ArchiverError err) {
         }
         else {
             password_.clear(); // the password may have been wrong
-            removeTempPaths(tempDir_, launchPaths_);
+            removeTempPaths(tempDir_, extractPaths_);
         }
         launchPaths_.clear();
+        extractPaths_.clear();
         break;
     case FR_ACTION_COPYING_FILES_TO_REMOTE:    /* copying extracted files to a remote location */
         break;
