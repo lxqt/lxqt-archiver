@@ -588,7 +588,7 @@ void Archiver::onDone(FrArchive*, FrAction action, FrProcError* error, Archiver*
 
     _this->busy_ = false;
 
-    QMetaObject::invokeMethod(_this, "finish", Qt::QueuedConnection, Q_ARG(FrAction, action), Q_ARG(ArchiverError, error));
+    QMetaObject::invokeMethod(_this, "finish", Qt::QueuedConnection, Q_ARG(FrAction, action), Q_ARG(ArchiverError, ArchiverError(error, _this->frArchive_->process->err.raw)));
 }
 
 void Archiver::onProgress(FrArchive*, double fraction, Archiver* _this) {

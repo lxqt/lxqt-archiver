@@ -1,5 +1,6 @@
 #include "archivererror.h"
 #include <QCoreApplication>
+#include <QMessageBox>
 
 ArchiverError::ArchiverError():
     type_{FR_PROC_ERROR_NONE},
@@ -8,7 +9,15 @@ ArchiverError::ArchiverError():
     code_{0} {
 }
 
-ArchiverError::ArchiverError(FrProcError* err): ArchiverError{} {
+ArchiverError::ArchiverError(FrProcError* err, GList* output): ArchiverError{} {
+    // only these come from a command that ran; otherwise the output is from an earlier command
+    if(err && (err->type == FR_PROC_ERROR_COMMAND_ERROR || err->type == FR_PROC_ERROR_EXITED_ABNORMALLY)) {
+        QStringList lines;
+        for(GList* l = output; l; l = l->next) {
+            lines << QString::fromUtf8(static_cast<const char*>(l->data));
+        }
+        details_ = lines.join(QLatin1Char('\n')).trimmed();
+    }
     if(err) {
         type_ = err->type;
         status_ = err->status;
@@ -72,4 +81,10 @@ int ArchiverError::code() const {
 
 QString ArchiverError::message() const {
     return message_;
+}
+
+void ArchiverError::showDialog(QWidget* parent) const {
+    QMessageBox box(QMessageBox::Critical, QObject::tr("Error"), message_, QMessageBox::Ok, parent);
+    box.setDetailedText(details_);
+    box.exec();
 }
