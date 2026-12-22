@@ -112,42 +112,42 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, USA.<
 <context>
     <name>ArchiverError</name>
     <message>
-        <location filename="../archivererror.cpp" line="25"/>
+        <location filename="../archivererror.cpp" line="34"/>
         <source>Failed to execute the command.</source>
         <translation>Ukaza ni bilo možno izvesti.</translation>
     </message>
     <message>
-        <location filename="../archivererror.cpp" line="28"/>
+        <location filename="../archivererror.cpp" line="37"/>
         <source>Command is not found.</source>
         <translation>Ukaz ne obstaja.</translation>
     </message>
     <message>
-        <location filename="../archivererror.cpp" line="31"/>
+        <location filename="../archivererror.cpp" line="40"/>
         <source>The command exited abnormally.</source>
         <translation>Ukaz ni uspel.</translation>
     </message>
     <message>
-        <location filename="../archivererror.cpp" line="34"/>
+        <location filename="../archivererror.cpp" line="43"/>
         <source>Password is required.</source>
         <translation>Potrebno je geslo.</translation>
     </message>
     <message>
-        <location filename="../archivererror.cpp" line="37"/>
+        <location filename="../archivererror.cpp" line="46"/>
         <source>Missing volume.</source>
         <translation>Manjka nosilec.</translation>
     </message>
     <message>
-        <location filename="../archivererror.cpp" line="40"/>
+        <location filename="../archivererror.cpp" line="49"/>
         <source>Bad charset.</source>
         <translation>Neznan nabor znakov.</translation>
     </message>
     <message>
-        <location filename="../archivererror.cpp" line="43"/>
+        <location filename="../archivererror.cpp" line="52"/>
         <source>Unsupported file format.</source>
         <translation>Format datoteke ni podprt.</translation>
     </message>
     <message>
-        <location filename="../archivererror.cpp" line="46"/>
+        <location filename="../archivererror.cpp" line="55"/>
         <source>Unknown errors happened.</source>
         <translation>Zgodile so se neznane napake.</translation>
     </message>
@@ -243,7 +243,7 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, USA.<
     <name>MainWindow</name>
     <message>
         <location filename="../mainwindow.ui" line="14"/>
-        <location filename="../mainwindow.cpp" line="328"/>
+        <location filename="../mainwindow.cpp" line="349"/>
         <source>File Archiver</source>
         <translation>Arhivsko orodje</translation>
     </message>
@@ -552,118 +552,112 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, USA.<
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="373"/>
-        <location filename="../mainwindow.cpp" line="403"/>
-        <location filename="../mainwindow.cpp" line="437"/>
+        <location filename="../mainwindow.cpp" line="394"/>
+        <location filename="../mainwindow.cpp" line="424"/>
+        <location filename="../mainwindow.cpp" line="458"/>
         <source>All files (*)</source>
         <translation>Vse datoteke (*)</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="408"/>
-        <location filename="../mainwindow.cpp" line="442"/>
+        <location filename="../mainwindow.cpp" line="429"/>
+        <location filename="../mainwindow.cpp" line="463"/>
         <source>Add only if &amp;newer</source>
         <translation>Dodaj samo &amp;novejše</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="467"/>
+        <location filename="../mainwindow.cpp" line="488"/>
         <source>Confirm</source>
         <translation>Potrdi</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="467"/>
+        <location filename="../mainwindow.cpp" line="488"/>
         <source>Are you sure you want to delete selected files?</source>
         <translation>Ali res želite izbrisati izbrane datoteke?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="769"/>
+        <location filename="../mainwindow.cpp" line="799"/>
         <source>Version: %1</source>
         <translation>Različica: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="878"/>
+        <location filename="../mainwindow.cpp" line="908"/>
         <source>%p %</source>
         <translatorcomment>Non-breaking space.</translatorcomment>
         <translation>%p&#xa0;%</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="982"/>
+        <location filename="../mainwindow.cpp" line="1012"/>
         <source>Success</source>
         <translation>Uspeh</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="982"/>
+        <location filename="../mainwindow.cpp" line="1012"/>
         <source>No errors have been found.</source>
         <translation>Ni najdenih napak.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="960"/>
-        <location filename="../mainwindow.cpp" line="1020"/>
-        <source>Error</source>
-        <translation>Napaka</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="371"/>
+        <location filename="../mainwindow.cpp" line="392"/>
         <source>Open</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="401"/>
+        <location filename="../mainwindow.cpp" line="422"/>
         <source>Add Files</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="434"/>
+        <location filename="../mainwindow.cpp" line="455"/>
         <source>Add Folder</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1050"/>
+        <location filename="../mainwindow.cpp" line="1082"/>
         <source>N/A</source>
         <translation>N/A</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1054"/>
+        <location filename="../mainwindow.cpp" line="1086"/>
         <source>Uncompressed Size:</source>
         <translation>Razširjena velikost:</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1056"/>
+        <location filename="../mainwindow.cpp" line="1088"/>
         <source>Compression Ratio:</source>
         <translation>Razmerje stiskanja:</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1075"/>
+        <location filename="../mainwindow.cpp" line="1107"/>
         <source>Link to</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1114"/>
+        <location filename="../mainwindow.cpp" line="1146"/>
         <source>File name</source>
         <translation>Ime</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1115"/>
+        <location filename="../mainwindow.cpp" line="1147"/>
         <source>File Type</source>
         <translatorcomment>https://wiki.lugos.si/slovenjenje:pravila</translatorcomment>
         <translation>Vrsta</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1116"/>
+        <location filename="../mainwindow.cpp" line="1148"/>
         <source>File Size</source>
         <translation>Velikost</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1117"/>
+        <location filename="../mainwindow.cpp" line="1149"/>
         <source>Modified</source>
         <translation>Spremenjena</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1118"/>
+        <location filename="../mainwindow.cpp" line="1150"/>
         <source>Encrypted</source>
         <translation>Šifrirana</translation>
     </message>
     <message numerus="yes">
-        <location filename="../mainwindow.cpp" line="1145"/>
+        <location filename="../mainwindow.cpp" line="1177"/>
         <source>%n file(s)</source>
         <translation>
             <numerusform>%n datoteka</numerusform>
@@ -720,8 +714,7 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, USA.<
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../main.cpp" line="248"/>
-        <location filename="../main.cpp" line="300"/>
+        <location filename="../archivererror.cpp" line="87"/>
         <source>Error</source>
         <translation>Napaka</translation>
     </message>

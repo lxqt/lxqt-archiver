@@ -113,42 +113,42 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, USA.<
 <context>
     <name>ArchiverError</name>
     <message>
-        <location filename="../archivererror.cpp" line="25"/>
+        <location filename="../archivererror.cpp" line="34"/>
         <source>Failed to execute the command.</source>
         <translation>명령을 실행하지 못했습니다.</translation>
     </message>
     <message>
-        <location filename="../archivererror.cpp" line="28"/>
+        <location filename="../archivererror.cpp" line="37"/>
         <source>Command is not found.</source>
         <translation>명령을 찾을 수 없습니다.</translation>
     </message>
     <message>
-        <location filename="../archivererror.cpp" line="31"/>
+        <location filename="../archivererror.cpp" line="40"/>
         <source>The command exited abnormally.</source>
         <translation>명령이 비정상적으로 종료되었습니다.</translation>
     </message>
     <message>
-        <location filename="../archivererror.cpp" line="34"/>
+        <location filename="../archivererror.cpp" line="43"/>
         <source>Password is required.</source>
         <translation>비밀번호가 필요합니다.</translation>
     </message>
     <message>
-        <location filename="../archivererror.cpp" line="37"/>
+        <location filename="../archivererror.cpp" line="46"/>
         <source>Missing volume.</source>
         <translation>볼륨이 누락되었습니다.</translation>
     </message>
     <message>
-        <location filename="../archivererror.cpp" line="40"/>
+        <location filename="../archivererror.cpp" line="49"/>
         <source>Bad charset.</source>
         <translation>잘못된 문자 집합입니다.</translation>
     </message>
     <message>
-        <location filename="../archivererror.cpp" line="43"/>
+        <location filename="../archivererror.cpp" line="52"/>
         <source>Unsupported file format.</source>
         <translation>지원되지 않는 파일 형식입니다.</translation>
     </message>
     <message>
-        <location filename="../archivererror.cpp" line="46"/>
+        <location filename="../archivererror.cpp" line="55"/>
         <source>Unknown errors happened.</source>
         <translation>알 수 없는 오류가 발생했습니다.</translation>
     </message>
@@ -244,7 +244,7 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, USA.<
     <name>MainWindow</name>
     <message>
         <location filename="../mainwindow.ui" line="14"/>
-        <location filename="../mainwindow.cpp" line="328"/>
+        <location filename="../mainwindow.cpp" line="349"/>
         <source>File Archiver</source>
         <translation>파일 압축 프로그램</translation>
     </message>
@@ -550,116 +550,110 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, USA.<
         <translation>48 px</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="373"/>
-        <location filename="../mainwindow.cpp" line="403"/>
-        <location filename="../mainwindow.cpp" line="437"/>
+        <location filename="../mainwindow.cpp" line="394"/>
+        <location filename="../mainwindow.cpp" line="424"/>
+        <location filename="../mainwindow.cpp" line="458"/>
         <source>All files (*)</source>
         <translation>모든 파일 (*)</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="408"/>
-        <location filename="../mainwindow.cpp" line="442"/>
+        <location filename="../mainwindow.cpp" line="429"/>
+        <location filename="../mainwindow.cpp" line="463"/>
         <source>Add only if &amp;newer</source>
         <translation>새 파일만 추가하기(&amp;N)</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="467"/>
+        <location filename="../mainwindow.cpp" line="488"/>
         <source>Confirm</source>
         <translation>확인</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="467"/>
+        <location filename="../mainwindow.cpp" line="488"/>
         <source>Are you sure you want to delete selected files?</source>
         <translation>선택한 파일을 삭제하시겠습니까?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="769"/>
+        <location filename="../mainwindow.cpp" line="799"/>
         <source>Version: %1</source>
         <translation>버전: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="878"/>
+        <location filename="../mainwindow.cpp" line="908"/>
         <source>%p %</source>
         <translation>%p %</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="982"/>
+        <location filename="../mainwindow.cpp" line="1012"/>
         <source>Success</source>
         <translation>성공</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="982"/>
+        <location filename="../mainwindow.cpp" line="1012"/>
         <source>No errors have been found.</source>
         <translation>오류가 발견되지 않았습니다.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="960"/>
-        <location filename="../mainwindow.cpp" line="1020"/>
-        <source>Error</source>
-        <translation>오류</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="371"/>
+        <location filename="../mainwindow.cpp" line="392"/>
         <source>Open</source>
         <translation>열기</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="401"/>
+        <location filename="../mainwindow.cpp" line="422"/>
         <source>Add Files</source>
         <translation>파일 추가하기</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="434"/>
+        <location filename="../mainwindow.cpp" line="455"/>
         <source>Add Folder</source>
         <translation>폴더 추가하기</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1050"/>
+        <location filename="../mainwindow.cpp" line="1082"/>
         <source>N/A</source>
         <translation>해당 없음</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1054"/>
+        <location filename="../mainwindow.cpp" line="1086"/>
         <source>Uncompressed Size:</source>
         <translation>비압축 크기:</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1056"/>
+        <location filename="../mainwindow.cpp" line="1088"/>
         <source>Compression Ratio:</source>
         <translation>압축율:</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1075"/>
+        <location filename="../mainwindow.cpp" line="1107"/>
         <source>Link to</source>
         <translation>링크하기</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1114"/>
+        <location filename="../mainwindow.cpp" line="1146"/>
         <source>File name</source>
         <translation>파일 이름</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1115"/>
+        <location filename="../mainwindow.cpp" line="1147"/>
         <source>File Type</source>
         <translation>파일 유형</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1116"/>
+        <location filename="../mainwindow.cpp" line="1148"/>
         <source>File Size</source>
         <translation>파일 크기</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1117"/>
+        <location filename="../mainwindow.cpp" line="1149"/>
         <source>Modified</source>
         <translation>수정됨</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1118"/>
+        <location filename="../mainwindow.cpp" line="1150"/>
         <source>Encrypted</source>
         <translation>암호화됨</translation>
     </message>
     <message numerus="yes">
-        <location filename="../mainwindow.cpp" line="1145"/>
+        <location filename="../mainwindow.cpp" line="1177"/>
         <source>%n file(s)</source>
         <translation>
             <numerusform>%n개 파일</numerusform>
@@ -712,8 +706,7 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, USA.<
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../main.cpp" line="248"/>
-        <location filename="../main.cpp" line="300"/>
+        <location filename="../archivererror.cpp" line="87"/>
         <source>Error</source>
         <translation>오류</translation>
     </message>

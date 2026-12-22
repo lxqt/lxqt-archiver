@@ -113,42 +113,42 @@ USA.</translation>
 <context>
     <name>ArchiverError</name>
     <message>
-        <location filename="../archivererror.cpp" line="25"/>
+        <location filename="../archivererror.cpp" line="34"/>
         <source>Failed to execute the command.</source>
         <translation>Αποτυχία εκτέλεσης της εντολής.</translation>
     </message>
     <message>
-        <location filename="../archivererror.cpp" line="28"/>
+        <location filename="../archivererror.cpp" line="37"/>
         <source>Command is not found.</source>
         <translation>Δεν βρέθηκε η εντολή.</translation>
     </message>
     <message>
-        <location filename="../archivererror.cpp" line="31"/>
+        <location filename="../archivererror.cpp" line="40"/>
         <source>The command exited abnormally.</source>
         <translation>Η εντολή τερματίστηκε κανονικά.</translation>
     </message>
     <message>
-        <location filename="../archivererror.cpp" line="34"/>
+        <location filename="../archivererror.cpp" line="43"/>
         <source>Password is required.</source>
         <translation>Απαιτείται κωδικός πρόσβασης.</translation>
     </message>
     <message>
-        <location filename="../archivererror.cpp" line="37"/>
+        <location filename="../archivererror.cpp" line="46"/>
         <source>Missing volume.</source>
         <translation>Ελλείπων τόμος.</translation>
     </message>
     <message>
-        <location filename="../archivererror.cpp" line="40"/>
+        <location filename="../archivererror.cpp" line="49"/>
         <source>Bad charset.</source>
         <translation>Ακατάλληλο σύνολο χαρακτήρων.</translation>
     </message>
     <message>
-        <location filename="../archivererror.cpp" line="43"/>
+        <location filename="../archivererror.cpp" line="52"/>
         <source>Unsupported file format.</source>
         <translation>Μη υποστηριζόμενη μορφή αρχείου.</translation>
     </message>
     <message>
-        <location filename="../archivererror.cpp" line="46"/>
+        <location filename="../archivererror.cpp" line="55"/>
         <source>Unknown errors happened.</source>
         <translation>Παρουσιάστηκαν άγνωστα σφάλματα.</translation>
     </message>
@@ -244,7 +244,7 @@ USA.</translation>
     <name>MainWindow</name>
     <message>
         <location filename="../mainwindow.ui" line="14"/>
-        <location filename="../mainwindow.cpp" line="328"/>
+        <location filename="../mainwindow.cpp" line="349"/>
         <source>File Archiver</source>
         <translation>Αρχειοθέτης</translation>
     </message>
@@ -550,116 +550,110 @@ USA.</translation>
         <translation>48 εικ</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="373"/>
-        <location filename="../mainwindow.cpp" line="403"/>
-        <location filename="../mainwindow.cpp" line="437"/>
+        <location filename="../mainwindow.cpp" line="394"/>
+        <location filename="../mainwindow.cpp" line="424"/>
+        <location filename="../mainwindow.cpp" line="458"/>
         <source>All files (*)</source>
         <translation>Όλα τα αρχεία (*)</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="408"/>
-        <location filename="../mainwindow.cpp" line="442"/>
+        <location filename="../mainwindow.cpp" line="429"/>
+        <location filename="../mainwindow.cpp" line="463"/>
         <source>Add only if &amp;newer</source>
         <translation>Προσθήκη μόνο αν είναι &amp;νεώτερο</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="467"/>
+        <location filename="../mainwindow.cpp" line="488"/>
         <source>Confirm</source>
         <translation>Επιβεβαίωση</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="467"/>
+        <location filename="../mainwindow.cpp" line="488"/>
         <source>Are you sure you want to delete selected files?</source>
         <translation>Είστε σίγουρος-η ότι θέλετε να διαγράψετε τα επιλεγμένα αρχεία;</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="769"/>
+        <location filename="../mainwindow.cpp" line="799"/>
         <source>Version: %1</source>
         <translation>Έκδοση: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="878"/>
+        <location filename="../mainwindow.cpp" line="908"/>
         <source>%p %</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="982"/>
+        <location filename="../mainwindow.cpp" line="1012"/>
         <source>Success</source>
         <translation>Επιτυχία</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="982"/>
+        <location filename="../mainwindow.cpp" line="1012"/>
         <source>No errors have been found.</source>
         <translation>Δεν βρέθηκαν σφάλματα.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="960"/>
-        <location filename="../mainwindow.cpp" line="1020"/>
-        <source>Error</source>
-        <translation>Σφάλμα</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="371"/>
+        <location filename="../mainwindow.cpp" line="392"/>
         <source>Open</source>
         <translation>Άνοιγμα</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="401"/>
+        <location filename="../mainwindow.cpp" line="422"/>
         <source>Add Files</source>
         <translation>Προσθήκη αρχείων</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="434"/>
+        <location filename="../mainwindow.cpp" line="455"/>
         <source>Add Folder</source>
         <translation>Προσθήκη φακέλου</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1050"/>
+        <location filename="../mainwindow.cpp" line="1082"/>
         <source>N/A</source>
         <translation>Μ/Δ</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1054"/>
+        <location filename="../mainwindow.cpp" line="1086"/>
         <source>Uncompressed Size:</source>
         <translation>Αποσυμπιεσμένο μέγεθος:</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1056"/>
+        <location filename="../mainwindow.cpp" line="1088"/>
         <source>Compression Ratio:</source>
         <translation>Λόγος συμπίεσης:</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1075"/>
+        <location filename="../mainwindow.cpp" line="1107"/>
         <source>Link to</source>
         <translation>Σύνδεσμος σε</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1114"/>
+        <location filename="../mainwindow.cpp" line="1146"/>
         <source>File name</source>
         <translation>Όνομα αρχείου</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1115"/>
+        <location filename="../mainwindow.cpp" line="1147"/>
         <source>File Type</source>
         <translation>Τύπος αρχείου</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1116"/>
+        <location filename="../mainwindow.cpp" line="1148"/>
         <source>File Size</source>
         <translation>Μέγεθος αρχείου</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1117"/>
+        <location filename="../mainwindow.cpp" line="1149"/>
         <source>Modified</source>
         <translation>Τροποποιήθηκε</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1118"/>
+        <location filename="../mainwindow.cpp" line="1150"/>
         <source>Encrypted</source>
         <translation>Κρυπτογραφημένο</translation>
     </message>
     <message numerus="yes">
-        <location filename="../mainwindow.cpp" line="1145"/>
+        <location filename="../mainwindow.cpp" line="1177"/>
         <source>%n file(s)</source>
         <translation>
             <numerusform>%n αρχείο</numerusform>
@@ -713,8 +707,7 @@ USA.</translation>
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../main.cpp" line="248"/>
-        <location filename="../main.cpp" line="300"/>
+        <location filename="../archivererror.cpp" line="87"/>
         <source>Error</source>
         <translation>Σφάλμα</translation>
     </message>
