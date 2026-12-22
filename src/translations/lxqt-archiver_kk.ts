@@ -111,42 +111,42 @@ Fifth Floor, Boston, MA 02110-1301, USA мекенжайына жазыңыз.</
 <context>
     <name>ArchiverError</name>
     <message>
-        <location filename="../archivererror.cpp" line="25"/>
+        <location filename="../archivererror.cpp" line="34"/>
         <source>Failed to execute the command.</source>
         <translation>Команданы орындау сәтсіз аяқталды.</translation>
     </message>
     <message>
-        <location filename="../archivererror.cpp" line="28"/>
+        <location filename="../archivererror.cpp" line="37"/>
         <source>Command is not found.</source>
         <translation>Команда табылмады.</translation>
     </message>
     <message>
-        <location filename="../archivererror.cpp" line="31"/>
+        <location filename="../archivererror.cpp" line="40"/>
         <source>The command exited abnormally.</source>
         <translation>Команда қалыпсыз аяқталды.</translation>
     </message>
     <message>
-        <location filename="../archivererror.cpp" line="34"/>
+        <location filename="../archivererror.cpp" line="43"/>
         <source>Password is required.</source>
         <translation>Пароль қажет.</translation>
     </message>
     <message>
-        <location filename="../archivererror.cpp" line="37"/>
+        <location filename="../archivererror.cpp" line="46"/>
         <source>Missing volume.</source>
         <translation>Том жетіспейді.</translation>
     </message>
     <message>
-        <location filename="../archivererror.cpp" line="40"/>
+        <location filename="../archivererror.cpp" line="49"/>
         <source>Bad charset.</source>
         <translation>Жарамсыз таңбалар жиынтығы.</translation>
     </message>
     <message>
-        <location filename="../archivererror.cpp" line="43"/>
+        <location filename="../archivererror.cpp" line="52"/>
         <source>Unsupported file format.</source>
         <translation>Қолдау көрсетілмейтін файл пішімі.</translation>
     </message>
     <message>
-        <location filename="../archivererror.cpp" line="46"/>
+        <location filename="../archivererror.cpp" line="55"/>
         <source>Unknown errors happened.</source>
         <translation>Белгісіз қателер орын алды.</translation>
     </message>
@@ -242,7 +242,7 @@ Fifth Floor, Boston, MA 02110-1301, USA мекенжайына жазыңыз.</
     <name>MainWindow</name>
     <message>
         <location filename="../mainwindow.ui" line="14"/>
-        <location filename="../mainwindow.cpp" line="328"/>
+        <location filename="../mainwindow.cpp" line="349"/>
         <source>File Archiver</source>
         <translation>Файлдық архивтеуші</translation>
     </message>
@@ -548,116 +548,110 @@ Fifth Floor, Boston, MA 02110-1301, USA мекенжайына жазыңыз.</
         <translation>48 пикс</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="373"/>
-        <location filename="../mainwindow.cpp" line="403"/>
-        <location filename="../mainwindow.cpp" line="437"/>
+        <location filename="../mainwindow.cpp" line="394"/>
+        <location filename="../mainwindow.cpp" line="424"/>
+        <location filename="../mainwindow.cpp" line="458"/>
         <source>All files (*)</source>
         <translation>Барлық файлдар (*)</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="408"/>
-        <location filename="../mainwindow.cpp" line="442"/>
+        <location filename="../mainwindow.cpp" line="429"/>
+        <location filename="../mainwindow.cpp" line="463"/>
         <source>Add only if &amp;newer</source>
         <translation>Тек &amp;жаңарақ болса қосу</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="467"/>
+        <location filename="../mainwindow.cpp" line="488"/>
         <source>Confirm</source>
         <translation>Растау</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="467"/>
+        <location filename="../mainwindow.cpp" line="488"/>
         <source>Are you sure you want to delete selected files?</source>
         <translation>Таңдалған файлдарды өшіруді растайсыз ба?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="769"/>
+        <location filename="../mainwindow.cpp" line="799"/>
         <source>Version: %1</source>
         <translation>Нұсқасы: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="878"/>
+        <location filename="../mainwindow.cpp" line="908"/>
         <source>%p %</source>
         <translation>%p %</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="982"/>
+        <location filename="../mainwindow.cpp" line="1012"/>
         <source>Success</source>
         <translation>Сәтті</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="982"/>
+        <location filename="../mainwindow.cpp" line="1012"/>
         <source>No errors have been found.</source>
         <translation>Қателер табылмады.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="960"/>
-        <location filename="../mainwindow.cpp" line="1020"/>
-        <source>Error</source>
-        <translation>Қате</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="371"/>
+        <location filename="../mainwindow.cpp" line="392"/>
         <source>Open</source>
         <translation>Ашу</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="401"/>
+        <location filename="../mainwindow.cpp" line="422"/>
         <source>Add Files</source>
         <translation>Файлдарды қосу</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="434"/>
+        <location filename="../mainwindow.cpp" line="455"/>
         <source>Add Folder</source>
         <translation>Буманы қосу</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1050"/>
+        <location filename="../mainwindow.cpp" line="1082"/>
         <source>N/A</source>
         <translation>N/A</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1054"/>
+        <location filename="../mainwindow.cpp" line="1086"/>
         <source>Uncompressed Size:</source>
         <translation>Сығылмаған өлшемі:</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1056"/>
+        <location filename="../mainwindow.cpp" line="1088"/>
         <source>Compression Ratio:</source>
         <translation>Сығу коэффициенті:</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1075"/>
+        <location filename="../mainwindow.cpp" line="1107"/>
         <source>Link to</source>
         <translation>Сілтеме:</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1114"/>
+        <location filename="../mainwindow.cpp" line="1146"/>
         <source>File name</source>
         <translation>Файл аты</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1115"/>
+        <location filename="../mainwindow.cpp" line="1147"/>
         <source>File Type</source>
         <translation>Файл түрі</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1116"/>
+        <location filename="../mainwindow.cpp" line="1148"/>
         <source>File Size</source>
         <translation>Файл өлшемі</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1117"/>
+        <location filename="../mainwindow.cpp" line="1149"/>
         <source>Modified</source>
         <translation>Өзгертілген</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1118"/>
+        <location filename="../mainwindow.cpp" line="1150"/>
         <source>Encrypted</source>
         <translation>Шифрланған</translation>
     </message>
     <message numerus="yes">
-        <location filename="../mainwindow.cpp" line="1145"/>
+        <location filename="../mainwindow.cpp" line="1177"/>
         <source>%n file(s)</source>
         <translation>
             <numerusform>%n файл</numerusform>
@@ -711,8 +705,7 @@ Fifth Floor, Boston, MA 02110-1301, USA мекенжайына жазыңыз.</
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../main.cpp" line="248"/>
-        <location filename="../main.cpp" line="300"/>
+        <location filename="../archivererror.cpp" line="87"/>
         <source>Error</source>
         <translation>Қате</translation>
     </message>

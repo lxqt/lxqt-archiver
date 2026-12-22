@@ -111,42 +111,42 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
 <context>
     <name>ArchiverError</name>
     <message>
-        <location filename="../archivererror.cpp" line="25"/>
+        <location filename="../archivererror.cpp" line="34"/>
         <source>Failed to execute the command.</source>
         <translation>Kan ikke udføre kommandoen.</translation>
     </message>
     <message>
-        <location filename="../archivererror.cpp" line="28"/>
+        <location filename="../archivererror.cpp" line="37"/>
         <source>Command is not found.</source>
         <translation>Ukendt kommando.</translation>
     </message>
     <message>
-        <location filename="../archivererror.cpp" line="31"/>
+        <location filename="../archivererror.cpp" line="40"/>
         <source>The command exited abnormally.</source>
         <translation>Kommandoen blev ikke afsluttet korrekt.</translation>
     </message>
     <message>
-        <location filename="../archivererror.cpp" line="34"/>
+        <location filename="../archivererror.cpp" line="43"/>
         <source>Password is required.</source>
         <translation>Adgangskode påkrævet.</translation>
     </message>
     <message>
-        <location filename="../archivererror.cpp" line="37"/>
+        <location filename="../archivererror.cpp" line="46"/>
         <source>Missing volume.</source>
         <translation>Delarkiv mangler.</translation>
     </message>
     <message>
-        <location filename="../archivererror.cpp" line="40"/>
+        <location filename="../archivererror.cpp" line="49"/>
         <source>Bad charset.</source>
         <translation>Forkert tegnsæt.</translation>
     </message>
     <message>
-        <location filename="../archivererror.cpp" line="43"/>
+        <location filename="../archivererror.cpp" line="52"/>
         <source>Unsupported file format.</source>
         <translation>Filformat ikke understøttet.</translation>
     </message>
     <message>
-        <location filename="../archivererror.cpp" line="46"/>
+        <location filename="../archivererror.cpp" line="55"/>
         <source>Unknown errors happened.</source>
         <translation>Ukendt fejl opstod.</translation>
     </message>
@@ -242,7 +242,7 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
     <name>MainWindow</name>
     <message>
         <location filename="../mainwindow.ui" line="14"/>
-        <location filename="../mainwindow.cpp" line="328"/>
+        <location filename="../mainwindow.cpp" line="349"/>
         <source>File Archiver</source>
         <translation>Arkivhåndtering</translation>
     </message>
@@ -548,116 +548,110 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
         <translation>48 px</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="373"/>
-        <location filename="../mainwindow.cpp" line="403"/>
-        <location filename="../mainwindow.cpp" line="437"/>
+        <location filename="../mainwindow.cpp" line="394"/>
+        <location filename="../mainwindow.cpp" line="424"/>
+        <location filename="../mainwindow.cpp" line="458"/>
         <source>All files (*)</source>
         <translation>Alle filer (*)</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="408"/>
-        <location filename="../mainwindow.cpp" line="442"/>
+        <location filename="../mainwindow.cpp" line="429"/>
+        <location filename="../mainwindow.cpp" line="463"/>
         <source>Add only if &amp;newer</source>
         <translation>Tilføj kun hvis &amp;nyere</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="467"/>
+        <location filename="../mainwindow.cpp" line="488"/>
         <source>Confirm</source>
         <translation>Bekræft</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="467"/>
+        <location filename="../mainwindow.cpp" line="488"/>
         <source>Are you sure you want to delete selected files?</source>
         <translation>Er du sikker på, at du vil slette de valgte filer?</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="769"/>
+        <location filename="../mainwindow.cpp" line="799"/>
         <source>Version: %1</source>
         <translation>Version: %1</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="878"/>
+        <location filename="../mainwindow.cpp" line="908"/>
         <source>%p %</source>
         <translation>%p %</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="982"/>
+        <location filename="../mainwindow.cpp" line="1012"/>
         <source>Success</source>
         <translation>Succes</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="982"/>
+        <location filename="../mainwindow.cpp" line="1012"/>
         <source>No errors have been found.</source>
         <translation>Der er ikke fundet nogen fejl.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="960"/>
-        <location filename="../mainwindow.cpp" line="1020"/>
-        <source>Error</source>
-        <translation>Fejl</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.cpp" line="371"/>
+        <location filename="../mainwindow.cpp" line="392"/>
         <source>Open</source>
         <translation>Åben</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="401"/>
+        <location filename="../mainwindow.cpp" line="422"/>
         <source>Add Files</source>
         <translation>Tilføj Filer</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="434"/>
+        <location filename="../mainwindow.cpp" line="455"/>
         <source>Add Folder</source>
         <translation>Tilføj Folder</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1050"/>
+        <location filename="../mainwindow.cpp" line="1082"/>
         <source>N/A</source>
         <translation>I/T</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1054"/>
+        <location filename="../mainwindow.cpp" line="1086"/>
         <source>Uncompressed Size:</source>
         <translation>Ukomprimeret størrelse:</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1056"/>
+        <location filename="../mainwindow.cpp" line="1088"/>
         <source>Compression Ratio:</source>
         <translation>Kompressions forhold:</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1075"/>
+        <location filename="../mainwindow.cpp" line="1107"/>
         <source>Link to</source>
         <translation>Lænke til</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1114"/>
+        <location filename="../mainwindow.cpp" line="1146"/>
         <source>File name</source>
         <translation>Filnavn</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1115"/>
+        <location filename="../mainwindow.cpp" line="1147"/>
         <source>File Type</source>
         <translation>Filtype</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1116"/>
+        <location filename="../mainwindow.cpp" line="1148"/>
         <source>File Size</source>
         <translation>Filstørrelse</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1117"/>
+        <location filename="../mainwindow.cpp" line="1149"/>
         <source>Modified</source>
         <translation>Ændret</translation>
     </message>
     <message>
-        <location filename="../mainwindow.cpp" line="1118"/>
+        <location filename="../mainwindow.cpp" line="1150"/>
         <source>Encrypted</source>
         <translation>Krypteret</translation>
     </message>
     <message numerus="yes">
-        <location filename="../mainwindow.cpp" line="1145"/>
+        <location filename="../mainwindow.cpp" line="1177"/>
         <source>%n file(s)</source>
         <translation>
             <numerusform>%n fil</numerusform>
@@ -711,8 +705,7 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../main.cpp" line="248"/>
-        <location filename="../main.cpp" line="300"/>
+        <location filename="../archivererror.cpp" line="87"/>
         <source>Error</source>
         <translation>Fejl</translation>
     </message>
