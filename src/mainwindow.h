@@ -190,6 +190,7 @@ private:
 
     QString tempDir_;
     QStringList launchPaths_;
+    QStringList extractPaths_; // temp paths that View is extracting now
     QUrl lasrDir_;
 
     int splitterPos_;

@@ -181,6 +181,14 @@ fr_channel_data_reset (FrChannelData *channel)
 
 
 static void
+free_raw_lines (GList **lines)
+{
+	g_list_free_full (*lines, g_free);
+	*lines = NULL;
+}
+
+
+static void
 fr_channel_data_free (FrChannelData *channel)
 {
 	fr_channel_data_reset (channel);
@@ -215,6 +223,8 @@ struct _FrProcessPrivate {
 	guint        check_timeout;
 
 	FrProcError  first_error;
+	GList       *first_error_out;     /* output of the command that */
+	GList       *first_error_err;     /* caused the first error. */
 
 	gboolean     running;
 	gboolean     stopping;
@@ -355,6 +365,8 @@ fr_process_finalize (GObject *object)
 
 	g_clear_error (&process->error.gerror);
 	g_clear_error (&process->priv->first_error.gerror);
+	free_raw_lines (&process->priv->first_error_out);
+	free_raw_lines (&process->priv->first_error_err);
 
 	g_free (process->priv);
 
@@ -800,6 +812,14 @@ allow_sticky_processes_only (FrProcess *process,
 		g_clear_error (&process->priv->first_error.gerror);
 		if (process->error.gerror != NULL)
 			process->priv->first_error.gerror = g_error_copy (process->error.gerror);
+
+		/* Keep its output too: the sticky commands replace it. */
+		free_raw_lines (&process->priv->first_error_out);
+		free_raw_lines (&process->priv->first_error_err);
+		process->priv->first_error_out = process->out.raw;
+		process->priv->first_error_err = process->err.raw;
+		process->out.raw = NULL;
+		process->err.raw = NULL;
 	}
 
 	process->priv->sticky_only = TRUE;
@@ -956,6 +976,16 @@ check_child (gpointer data)
 	process->priv->current_command = -1;
 	process->priv->use_standard_locale = FALSE;
 
+	if (process->priv->sticky_only) {
+		/* Restore the output of the command that failed. */
+		free_raw_lines (&process->out.raw);
+		free_raw_lines (&process->err.raw);
+		process->out.raw = process->priv->first_error_out;
+		process->err.raw = process->priv->first_error_err;
+		process->priv->first_error_out = NULL;
+		process->priv->first_error_err = NULL;
+	}
+
 	if (process->out.raw != NULL)
 		process->out.raw = g_list_reverse (process->out.raw);
 	if (process->err.raw != NULL)
@@ -1000,6 +1030,8 @@ fr_process_start (FrProcess *process)
 
 	fr_channel_data_reset (&process->out);
 	fr_channel_data_reset (&process->err);
+	free_raw_lines (&process->priv->first_error_out);
+	free_raw_lines (&process->priv->first_error_err);
 
 	process->priv->sticky_only = FALSE;
 	process->priv->current_command = 0;

@@ -245,7 +245,7 @@ static int runApp(QApplication& app) {
         // we can only add files after the archive is fully created
         QObject::connect(&archiver, &Archiver::finish, &dlg, [&](FrAction action, ArchiverError err) {
             if(err.hasError()) {
-                QMessageBox::critical(&dlg, QObject::tr("Error"), err.message());
+                err.showDialog(&dlg);
                 dlg.reject();
                 return;
             }
@@ -297,7 +297,7 @@ static int runApp(QApplication& app) {
                             return;
                         }
                     }
-                    QMessageBox::critical(&dlg, QObject::tr("Error"), err.message());
+                    err.showDialog(&dlg);
                     dlg.reject();
                     return;
                 }

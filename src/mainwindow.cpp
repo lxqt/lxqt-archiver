@@ -51,6 +51,27 @@
 
 #include <map>
 
+// A file in the temp dir is taken as already extracted, so only a successful
+// extraction may leave files there. A failed one can leave truncated, empty or
+// full-size corrupt files, and its exit status doesn't say which file failed.
+static void removeTempPaths(const QString& tempDir, const QStringList& paths) {
+    const QString root = QDir(tempDir).canonicalPath() + QLatin1Char('/');
+    for(const auto& path : paths) {
+        QFileInfo info(path);
+        // archive paths may hold ".." or go through an extracted symlink: never leave the temp dir
+        const QString parent = QFileInfo(info.absolutePath()).canonicalFilePath() + QLatin1Char('/');
+        if(root.size() == 1 || !parent.startsWith(root)) {
+            continue;
+        }
+        if(info.isDir() && !info.isSymLink()) {
+            QDir(path).removeRecursively();
+        }
+        else {
+            QFile::remove(path);
+        }
+    }
+}
+
 
 MainWindow::MainWindow(QWidget* parent):
     QMainWindow(parent),
@@ -536,6 +557,7 @@ void MainWindow::on_actionExtract_triggered(bool /*checked*/) {
 
 void MainWindow::viewSelectedFiles() {
     launchPaths_.clear();
+    extractPaths_.clear();
     if(tempDir_.isEmpty()) {
         return;
     }
@@ -552,6 +574,7 @@ void MainWindow::viewSelectedFiles() {
                         password_ = PasswordDialog::askPassword(this).toStdString();
                     }
                     files.emplace_back(item->data());
+                    extractPaths_ << fileName;
                 }
             }
         }
@@ -631,6 +654,7 @@ void MainWindow::onDragStarted() {
     if(auto selModel = ui_->fileListView->selectionModel()) {
         const QString curDirPath = QString::fromStdString(currentDirPath_);
         QStringList fileNames;
+        QStringList extractPaths; // only these are written by this extraction
         std::vector<const FileData*> files;
         const QModelIndexList indexes = selModel->selectedRows();
         for(const auto idx : indexes) {
@@ -649,6 +673,7 @@ void MainWindow::onDragStarted() {
                             password_ = PasswordDialog::askPassword(this).toStdString();
                         }
                         files.emplace_back(item->data());
+                        extractPaths << fileName;
                     }
                 }
             }
@@ -669,7 +694,12 @@ void MainWindow::onDragStarted() {
                 }
             }
             else { // wait until all files are extracted
-                connect(archiver_.get(), &Archiver::finish, drag, [drag]() {
+                connect(archiver_.get(), &Archiver::finish, drag, [this, drag, extractPaths](FrAction, ArchiverError err) {
+                    if(err.hasError()) {
+                        removeTempPaths(tempDir_, extractPaths);
+                        drag->deleteLater();
+                        return;
+                    }
                     if(drag->exec(Qt::CopyAction) == Qt::IgnoreAction && drag) {
                         drag->deleteLater();
                     }
@@ -957,7 +987,7 @@ void MainWindow::onActionFinished(FrAction action, ArchiverError err) {
                 }
             }
 
-            QMessageBox::critical(this, tr("Error"), err.message());
+            err.showDialog(this);
             return;
         }
         //qDebug("content listed");
@@ -1005,8 +1035,10 @@ void MainWindow::onActionFinished(FrAction action, ArchiverError err) {
         }
         else {
             password_.clear(); // the password may have been wrong
+            removeTempPaths(tempDir_, extractPaths_);
         }
         launchPaths_.clear();
+        extractPaths_.clear();
         break;
     case FR_ACTION_COPYING_FILES_TO_REMOTE:    /* copying extracted files to a remote location */
         break;
@@ -1017,7 +1049,7 @@ void MainWindow::onActionFinished(FrAction action, ArchiverError err) {
     }
 
     if(err.hasError()) {
-        QMessageBox::critical(this, tr("Error"), err.message());
+        err.showDialog(this);
     }
 }
 
