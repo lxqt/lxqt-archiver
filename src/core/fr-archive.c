@@ -3156,7 +3156,7 @@ g_print("dest: %s\n", destination);
 	for (scan = file_list; scan; scan = scan->next) {
 		FileData   *fdata;
 		char       *archive_list_filename = scan->data;
-		char        dest_filename[4096];
+		g_autofree char *dest_filename = NULL;
 		const char *filename;
 
         fdata = find_file_in_archive (archive, archive_list_filename);
@@ -3178,9 +3178,9 @@ g_print("  fn: %s, p:%p\n", archive_list_filename, fdata);
 
 		if ((destination[strlen (destination) - 1] == '/')
 		    || (filename[0] == '/'))
-			sprintf (dest_filename, "%s%s", destination, filename);
+			dest_filename = g_strconcat (destination, filename, NULL);
 		else
-			sprintf (dest_filename, "%s/%s", destination, filename);
+			dest_filename = g_strconcat (destination, "/", filename, NULL);
 
 		/*debug (DEBUG_INFO, "-> %s\n", dest_filename);*/
 g_print("dest fn: %s\n", dest_filename);
