@@ -6,7 +6,7 @@
     <message>
         <location filename="../about.ui" line="14"/>
         <source>About</source>
-        <translation>Осы туралы</translation>
+        <translation>Бағдарлама туралы</translation>
     </message>
     <message>
         <location filename="../about.ui" line="34"/>
@@ -16,7 +16,7 @@
     <message>
         <location filename="../about.ui" line="57"/>
         <source>A simple and desktop-agnostic Qt file archiver</source>
-        <translation>Қарапайым және жұмыс үстеліне тәуелсіз Qt файлдық архивтеушісі</translation>
+        <translation>Кез келген жұмыс үстелі ортасында қолданылатын қарапайым Qt файл архивтеушісі</translation>
     </message>
     <message>
         <location filename="../about.ui" line="67"/>
@@ -42,9 +42,9 @@ LXQt Archiver is derived from the following programs:
         <translation>Бағдарламалау:
 * Hong Jen Yee (PCMan) &lt;pcman.tw@gmail.com&gt;
 
-LXQt архивтеушісі келесі бағдарламалар негізінде жасалған:
+LXQt архивтеушісі мына бағдарламалардың негізінде жасалған:
 * MATE жұмыс үстелінің Engrampa бағдарламасы
-* Gnome жұмыс үстелінің File Roller бағдарламасы
+* GNOME жұмыс үстелінің File Roller бағдарламасы
 </translation>
     </message>
     <message>
@@ -123,7 +123,7 @@ Fifth Floor, Boston, MA 02110-1301, USA мекенжайына жазыңыз.</
     <message>
         <location filename="../archivererror.cpp" line="40"/>
         <source>The command exited abnormally.</source>
-        <translation>Команда қалыпсыз аяқталды.</translation>
+        <translation>Команда апаттық түрде аяқталды.</translation>
     </message>
     <message>
         <location filename="../archivererror.cpp" line="43"/>
@@ -161,7 +161,7 @@ Fifth Floor, Boston, MA 02110-1301, USA мекенжайына жазыңыз.</
     <message>
         <location filename="../create.ui" line="36"/>
         <source>Split into volumes of</source>
-        <translation>Келесі өлшемді томдарға бөлу</translation>
+        <translation>Томдарға бөлу, том өлшемі</translation>
     </message>
     <message>
         <location filename="../create.ui" line="43"/>
@@ -171,7 +171,7 @@ Fifth Floor, Boston, MA 02110-1301, USA мекенжайына жазыңыз.</
     <message>
         <location filename="../create.ui" line="50"/>
         <source>Encrypt the file list too</source>
-        <translation>Файлдар тізімін де шифрлеу</translation>
+        <translation>Файлдар тізімін де шифрлау</translation>
     </message>
 </context>
 <context>
@@ -244,7 +244,7 @@ Fifth Floor, Boston, MA 02110-1301, USA мекенжайына жазыңыз.</
         <location filename="../mainwindow.ui" line="14"/>
         <location filename="../mainwindow.cpp" line="349"/>
         <source>File Archiver</source>
-        <translation>Файлдық архивтеуші</translation>
+        <translation>Файл архивтеушісі</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="62"/>
@@ -284,7 +284,7 @@ Fifth Floor, Boston, MA 02110-1301, USA мекенжайына жазыңыз.</
     <message>
         <location filename="../mainwindow.ui" line="191"/>
         <source>&amp;About</source>
-        <translation>Осы тур&amp;алы</translation>
+        <translation>Бағдарлама &amp;туралы</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="200"/>
@@ -309,7 +309,7 @@ Fifth Floor, Boston, MA 02110-1301, USA мекенжайына жазыңыз.</
     <message>
         <location filename="../mainwindow.ui" line="223"/>
         <source>Save &amp;As</source>
-        <translation>Қалайша с&amp;ақтау</translation>
+        <translation>Басқаша &amp;сақтау</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="226"/>
@@ -414,7 +414,7 @@ Fifth Floor, Boston, MA 02110-1301, USA мекенжайына жазыңыз.</
     <message>
         <location filename="../mainwindow.ui" line="342"/>
         <source>&amp;Find</source>
-        <translation>&amp;Табу</translation>
+        <translation>Із&amp;деу</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="345"/>
@@ -495,17 +495,17 @@ Fifth Floor, Boston, MA 02110-1301, USA мекенжайына жазыңыз.</
     <message>
         <location filename="../mainwindow.ui" line="451"/>
         <source>Filename &amp;Encoding</source>
-        <translation>Файл атының &amp;кодталуы</translation>
+        <translation>Файл атауының &amp;кодталуы</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="456"/>
         <source>&amp;View Selected Items</source>
-        <translation>Таңдалған элементтерді &amp;көру</translation>
+        <translation>Таңдалған элементтерді қара&amp;у</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="461"/>
         <source>&amp;Filter</source>
-        <translation>&amp;Сүзгі</translation>
+        <translation>&amp;Сүзгілеу</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="472"/>
@@ -558,7 +558,7 @@ Fifth Floor, Boston, MA 02110-1301, USA мекенжайына жазыңыз.</
         <location filename="../mainwindow.cpp" line="429"/>
         <location filename="../mainwindow.cpp" line="463"/>
         <source>Add only if &amp;newer</source>
-        <translation>Тек &amp;жаңарақ болса қосу</translation>
+        <translation>Тек &amp;жаңарақ файлдарды қосу</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="488"/>
@@ -568,7 +568,7 @@ Fifth Floor, Boston, MA 02110-1301, USA мекенжайына жазыңыз.</
     <message>
         <location filename="../mainwindow.cpp" line="488"/>
         <source>Are you sure you want to delete selected files?</source>
-        <translation>Таңдалған файлдарды өшіруді растайсыз ба?</translation>
+        <translation>Таңдалған файлдарды өшіру керек пе?</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="799"/>
@@ -583,7 +583,7 @@ Fifth Floor, Boston, MA 02110-1301, USA мекенжайына жазыңыз.</
     <message>
         <location filename="../mainwindow.cpp" line="1012"/>
         <source>Success</source>
-        <translation>Сәтті</translation>
+        <translation>Сәтті аяқталды</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="1012"/>
@@ -623,12 +623,12 @@ Fifth Floor, Boston, MA 02110-1301, USA мекенжайына жазыңыз.</
     <message>
         <location filename="../mainwindow.cpp" line="1107"/>
         <source>Link to</source>
-        <translation>Сілтеме:</translation>
+        <translation>Келесіге сілтеме</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="1146"/>
         <source>File name</source>
-        <translation>Файл аты</translation>
+        <translation>Файл атауы</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="1147"/>
@@ -686,7 +686,7 @@ Fifth Floor, Boston, MA 02110-1301, USA мекенжайына жазыңыз.</
     <message>
         <location filename="../passworddialog.ui" line="61"/>
         <source>&lt;i&gt;&lt;b&gt;Note:&lt;/b&gt; the password will be used to encrypt files you add to the current archive, and to decrypt files you extract from the current archive. When the archive is closed the password will be deleted.&lt;/i&gt;</source>
-        <translation>&lt;i&gt;&lt;b&gt;Ескертпе:&lt;/b&gt; пароль ағымдағы архивке қосылатын файлдарды шифрлау үшін және ағымдағы архивтен шығарылатын файлдарды шифрдан шығару үшін қолданылады. Архив жабылған кезде пароль өшіріледі.&lt;/i&gt;</translation>
+        <translation>&lt;i&gt;&lt;b&gt;Ескертпе:&lt;/b&gt; пароль осы архивке қосылатын файлдарды шифрлауға және одан тарқатылатын файлдарды шифрдан шығаруға қолданылады. Архив жабылғанда пароль өшіріледі.&lt;/i&gt;</translation>
     </message>
 </context>
 <context>
@@ -717,7 +717,7 @@ Fifth Floor, Boston, MA 02110-1301, USA мекенжайына жазыңыз.</
     <message>
         <location filename="../corestrs.h" line="7"/>
         <source>Tar compressed with 7z (.tar.7z)</source>
-        <translation>7z арқылы сығылған Tar (.tar.7z)</translation>
+        <translation>7z арқылы сығылған tar (.tar.7z)</translation>
     </message>
     <message>
         <location filename="../corestrs.h" line="8"/>
@@ -742,12 +742,12 @@ Fifth Floor, Boston, MA 02110-1301, USA мекенжайына жазыңыз.</
     <message>
         <location filename="../corestrs.h" line="12"/>
         <source>Tar compressed with bzip2 (.tar.bz2)</source>
-        <translation>Bzip2 көмегімен сығылған tar (.tar.bz2)</translation>
+        <translation>bzip2 арқылы сығылған tar (.tar.bz2)</translation>
     </message>
     <message>
         <location filename="../corestrs.h" line="13"/>
         <source>Tar compressed with bzip (.tar.bz)</source>
-        <translation>Bzip көмегімен сығылған tar (.tar.bz)</translation>
+        <translation>bzip арқылы сығылған tar (.tar.bz)</translation>
     </message>
     <message>
         <location filename="../corestrs.h" line="14"/>
@@ -757,17 +757,17 @@ Fifth Floor, Boston, MA 02110-1301, USA мекенжайына жазыңыз.</
     <message>
         <location filename="../corestrs.h" line="15"/>
         <source>Rar Archived Comic Book (.cbr)</source>
-        <translation>Rar форматындағы комикс архиві (.cbr)</translation>
+        <translation>RAR пішіміндегі комикс архиві (.cbr)</translation>
     </message>
     <message>
         <location filename="../corestrs.h" line="16"/>
         <source>Zip Archived Comic Book (.cbz)</source>
-        <translation>Zip форматындағы комикс архиві (.cbz)</translation>
+        <translation>ZIP пішіміндегі комикс архиві (.cbz)</translation>
     </message>
     <message>
         <location filename="../corestrs.h" line="17"/>
         <source>Tar compressed with gzip (.tar.gz)</source>
-        <translation>Gzip көмегімен сығылған tar (.tar.gz)</translation>
+        <translation>gzip арқылы сығылған tar (.tar.gz)</translation>
     </message>
     <message>
         <location filename="../corestrs.h" line="18"/>
@@ -797,7 +797,7 @@ Fifth Floor, Boston, MA 02110-1301, USA мекенжайына жазыңыз.</
     <message>
         <location filename="../corestrs.h" line="23"/>
         <source>Tar compressed with lrzip (.tar.lrz)</source>
-        <translation>lrzip көмегімен сығылған tar (.tar.lrz)</translation>
+        <translation>lrzip арқылы сығылған tar (.tar.lrz)</translation>
     </message>
     <message>
         <location filename="../corestrs.h" line="24"/>
@@ -827,7 +827,7 @@ Fifth Floor, Boston, MA 02110-1301, USA мекенжайына жазыңыз.</
     <message>
         <location filename="../corestrs.h" line="29"/>
         <source>Tar uncompressed (.tar)</source>
-        <translation>Сығылмаған Tar (.tar)</translation>
+        <translation>Сығылмаған tar (.tar)</translation>
     </message>
     <message>
         <location filename="../corestrs.h" line="30"/>
@@ -870,7 +870,7 @@ Fifth Floor, Boston, MA 02110-1301, USA мекенжайына жазыңыз.</
         <location filename="../corestrs.h" line="62"/>
         <location filename="../main.cpp" line="240"/>
         <source>Adding file: </source>
-        <translation>Файлды қосу: </translation>
+        <translation>Файл қосылуда: </translation>
     </message>
     <message>
         <location filename="../corestrs.h" line="40"/>
@@ -878,7 +878,7 @@ Fifth Floor, Boston, MA 02110-1301, USA мекенжайына жазыңыз.</
         <location filename="../corestrs.h" line="64"/>
         <location filename="../main.cpp" line="282"/>
         <source>Extracting file: </source>
-        <translation>Файлды тарқату: </translation>
+        <translation>Файл тарқатылуда: </translation>
     </message>
     <message>
         <location filename="../corestrs.h" line="43"/>
@@ -889,22 +889,22 @@ Fifth Floor, Boston, MA 02110-1301, USA мекенжайына жазыңыз.</
         <location filename="../corestrs.h" line="47"/>
         <location filename="../corestrs.h" line="63"/>
         <source>Removing file: </source>
-        <translation>Файлды өшіру: </translation>
+        <translation>Файл өшірілуде: </translation>
     </message>
     <message>
         <location filename="../corestrs.h" line="48"/>
         <source>Deleting files from archive</source>
-        <translation>Архивтен файлдарды өшіру</translation>
+        <translation>Файлдар архивтен өшірілуде</translation>
     </message>
     <message>
         <location filename="../corestrs.h" line="50"/>
         <source>Recompressing archive</source>
-        <translation>Архивті қайта сығу</translation>
+        <translation>Архив қайта сығылуда</translation>
     </message>
     <message>
         <location filename="../corestrs.h" line="51"/>
         <source>Decompressing archive</source>
-        <translation>Архивті тарқату</translation>
+        <translation>Архив тарқатылуда</translation>
     </message>
     <message>
         <location filename="../corestrs.h" line="54"/>
@@ -924,7 +924,7 @@ Fifth Floor, Boston, MA 02110-1301, USA мекенжайына жазыңыз.</
     <message>
         <location filename="../corestrs.h" line="57"/>
         <source>You don&apos;t have the right permissions.</source>
-        <translation>Сізде тиісті рұқсаттар жоқ.</translation>
+        <translation>Тиісті рұқсаттар жоқ.</translation>
     </message>
     <message>
         <location filename="../corestrs.h" line="58"/>
